@@ -1,4 +1,4 @@
-README.md v1.0.0 (Last Rev: 10/18/2026)
+README.md v1.1.0 (Last Rev: 2026-12-20)
 
 # WinGetAutoUpdate-Blocklist (MVTS-Corp Master List)
 
@@ -33,6 +33,8 @@ Every entry is here because WAU auto-updating it caused a problem. Do not remove
 | `Microsoft.AdministrativeTemplates` | Same as Maintenance Service: repeated failed updates and log noise. |
 | `Mozilla.VPN` | Not yet recorded. |
 | `Mobatek.MobaXterm` | Licensing. WAU installed the Home edition over Professional, downgrading the license. Updated manually a few times a year. |
+| `RaspberryPiFoundation.RaspberryPiImager` | WinGet reports the installed version with a leading `v` (for example `v2.1.0`) while the manifest uses `2.1.0`. WAU's `Confirm-Installation` check fails on the prefix mismatch, causing repeated install retries and false update-failure alerts. |
+| `Synology.*` | Synology applications have their own built-in updater and conflict with WinGet updates (for example MSI error 1603 on `Synology.DriveClient` when upgrading over an exe-installed build). |
 
 Known wildcard side effects, under review:
 

@@ -2,6 +2,12 @@
 
 All notable changes to this repo are documented here. Newest first.
 
+## [2.1.0] - 2026-12-20
+
+### Added
+- `RaspberryPiFoundation.RaspberryPiImager` to `excluded_apps.txt` (leading `v` in installed version string causes WAU `Confirm-Installation` to falsely fail and retry 3 times).
+- `Synology.*` to `excluded_apps.txt` (Synology applications use their own updater and conflict with WinGet, including MSI error 1603 on `Synology.DriveClient`).
+
 ## [2.0.0] - 2026-10-18
 
 ### Changed

@@ -6,3 +6,5 @@ Mozilla.VPN
 Mobatek.MobaXterm
 Microsoft.AdministrativeTemplates
 Google.Chrome*
+RaspberryPiFoundation.RaspberryPiImager
+Synology.*
