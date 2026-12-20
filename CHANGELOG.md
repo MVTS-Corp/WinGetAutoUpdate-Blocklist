@@ -2,6 +2,11 @@
 
 All notable changes to this repo are documented here. Newest first.
 
+## [2.2.0] - 2026-12-20
+
+### Added
+- `EclipseAdoptium.Temurin.*` to `excluded_apps.txt` (side-by-side installs and version string mismatch between installed build and WinGet manifest cause WAU `Confirm-Installation` to falsely fail and retry 3 times).
+
 ## [2.1.0] - 2026-12-20
 
 ### Added

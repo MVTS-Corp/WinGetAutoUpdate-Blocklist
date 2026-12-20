@@ -8,3 +8,4 @@ Microsoft.AdministrativeTemplates
 Google.Chrome*
 RaspberryPiFoundation.RaspberryPiImager
 Synology.*
+EclipseAdoptium.Temurin.*
