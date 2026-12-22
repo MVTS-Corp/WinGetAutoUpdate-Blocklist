@@ -1,8 +1,6 @@
 Microsoft.Edge*
 Mozilla.Firefox*
-Mozilla.Thunderbird
 Mozilla.MaintenanceService
-Mozilla.VPN
 Mobatek.MobaXterm
 Microsoft.AdministrativeTemplates
 Google.Chrome*

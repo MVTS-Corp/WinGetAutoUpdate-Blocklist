@@ -2,6 +2,14 @@
 
 All notable changes to this repo are documented here. Newest first.
 
+## [2.4.0] - 2026-12-22
+
+### Removed
+- `Mozilla.Thunderbird` and `Mozilla.VPN` from `excluded_apps.txt`, as a trial because no original reason was recorded.
+
+### Changed
+- Updated `README.md` (`v1.4.0`) to record the trial removals and confirm the `Mozilla.MaintenanceService` failure from `2026-04-15` WAU logs.
+
 ## [2.3.0] - 2026-12-22
 
 ### Added

@@ -1,4 +1,4 @@
-README.md v1.3.0 (Last Rev: 2026-12-22)
+README.md v1.4.0 (Last Rev: 2026-12-22)
 
 # WinGetAutoUpdate-Blocklist (MVTS-Corp Master List)
 
@@ -28,15 +28,15 @@ Every entry is here because WAU auto-updating it caused a problem. Do not remove
 | `Microsoft.Edge*` | Updated by other means (Active Directory, Microsoft 365, RMM). |
 | `Mozilla.Firefox*` | Updated by other means (Active Directory, RMM). |
 | `Google.Chrome*` | Updated by other means (Active Directory, RMM). |
-| `Mozilla.Thunderbird` | Unknown. Possibly user workflow disruption. |
-| `Mozilla.MaintenanceService` | WAU repeatedly tried and failed to update it, creating log noise (from memory, unconfirmed). It has no package in the winget source today. |
+| `Mozilla.MaintenanceService` | WAU failed trying to update it (`143.0.4` to `149.0.2rc1` confirmed in `2026-04-15` `updates.log`), creating log noise. It has no package in the winget source today. |
 | `Microsoft.AdministrativeTemplates` | Same as Maintenance Service: repeated failed updates and log noise. |
-| `Mozilla.VPN` | Not yet recorded. |
 | `Mobatek.MobaXterm` | Licensing. WAU installed the Home edition over Professional, downgrading the license. Updated manually a few times a year. |
 | `RaspberryPiFoundation.RaspberryPiImager` | WinGet reports the installed version with a leading `v` (for example `v2.1.0`) while the manifest uses `2.1.0`. WAU's `Confirm-Installation` check fails on the prefix mismatch, causing repeated install retries and false update-failure alerts. |
 | `Synology.*` | Synology applications have their own built-in updater and conflict with WinGet updates (for example MSI error 1603 on `Synology.DriveClient` when upgrading over an exe-installed build). |
 | `EclipseAdoptium.Temurin.*` | Patch releases install side-by-side and report a different installed version format than the WinGet manifest (for example `11.0.33.10001` versus `11.0.33.101`). WAU's `Confirm-Installation` check fails on the mismatch, causing repeated install retries and false update-failure alerts. |
 | `AgileBits.1Password` | Built-in auto-updater conflicts with WAU updates. Exact ID used so `AgileBits.1Password.CLI` is not blocked. |
+
+Removed on 2026-12-22: `Mozilla.Thunderbird` and `Mozilla.VPN`, as a trial because no original reason was recorded. If auto-updating either causes an issue, add it back with the reason.
 
 Known wildcard side effects, under review:
 
