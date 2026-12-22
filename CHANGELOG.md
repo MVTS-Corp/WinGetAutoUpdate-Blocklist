@@ -2,6 +2,11 @@
 
 All notable changes to this repo are documented here. Newest first.
 
+## [2.3.0] - 2026-12-22
+
+### Added
+- `AgileBits.1Password` to `excluded_apps.txt` (built-in auto-updater conflicts with WAU; exact ID used to avoid blocking `AgileBits.1Password.CLI`).
+
 ## [2.2.0] - 2026-12-20
 
 ### Added
